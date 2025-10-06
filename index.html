@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://kit.fontawesome.com/e7fd293092.js" crossorigin="anonymous"></script>
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <!-- Navbar-->
+
+  <header>
+    
+    <nav class="navbar">
+
+      <!-- Navbar Logo -->
+      <a href="#">
+        <img src="logo.jpg" class="navbar-logo">
+      </a>
+
+      <!-- Nabar list-->
+
+      <ul class="navbar-links-list">
+        <li>
+          <a href="#Home" class="navbar-each-link">Home</a>
+        </li>
+        <li>
+          <a href="#AboutUs" class="navbar-each-link">About Us</a>
+        </li>
+        <li>
+          <a href="#OurServices" class="navbar-each-link">Our Services</a>
+        </li>
+        <li>
+          <a href="#Pricing" class="navbar-each-link">Pricing</a>
+        </li>
+        <li>
+          <a href="#FaQ" class="navbar-each-link">FAQ</a>
+        </li>
+      </ul>
+
+      <!-- Nabar Button,icon-->
+
+      <button class="btn">Get A Quote</button>
+
+     <button class="icon-btn" id="icon">
+       <i class="fa-solid fa-bars icon"></i>
+     </button>
+
+    </nav>
+
+
+    <!-- Drop Down Bar-->
+
+    <div class="navbar-bottom-bar" id="navbarBottomCard">
+      <a href="#Home" class="navbar-each-link">Home</a>
+      <a href="#AboutUs" class="navbar-each-link">About Us</a>
+      <a href="#OurServices" class="navbar-each-link">Our Services</a>
+      <a href="#Pricing" class="navbar-each-link">Pricing</a>
+      <a href="#Faq" class="navbar-each-link">FAQ</a>
+
+      <button class="btn">Get A Quote</button>
+
+    </div>
+
+  </header>
+
+  <!-- Hero section-->
+  <section class="hero section">
+
+    <div class="hero-section-detailed-container">
+
+      <!-- Detailed Hero Section -->
+      <div class="detailed-card">
+        <h1>Your Resume <span> Deserves A Yes</span> Let’s Make It Happen</h1>
+        <p>If Your Resume Isn’t Getting Responses, It’s Time For an Upgrade. Get ATS-Optimized Resume Crafted by HR Experts to Help You Land More Interviews. Our Resumes Are Designed To Get Your Foot In The Door And Place Your Name At The Top Of The Shortlist.</p>
+        <button class="pakage-btn hero-section-btn">RESUME PAKAGES</button>
+        <button class="btn hero-section-btn">CONTACT US</button>
+      </div>
+
+      <!-- Hero Section Img -->
+      <img src="home.png" alt="hero img" class="hero-img"/>
+
+    </div>
+
+  </section>
+
+  <!-- Features Section-->
+  <section class="section">
+    <div class="features-section-detailed-container">
+
+      <!-- Top Card-->
+      <div class="top-card">
+        <span>What You Get</span>
+        <p class="caption">You’re Not Just Another Applicant And Your Resume Shouldn’t Look Like One</p>
+      </div>
+
+      <!-- Features cards -->
+
+      <div class="feature-cards-container">
+        <div class="feature-card">
+          <img src="CMS.jpg" alt="feature"/>
+          <h1>A Resume That Passes ATS Filters</h1>
+          <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes—not rejection piles.</p>
+        </div>
+        <div class="feature-card">
+          <img src="CMS (1).jpg" alt="feature"/>
+          <h1>A Cover Letter That Gets Read</h1>
+          <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+        </div>
+        <div class="feature-card">
+          <img src="CMS (2).jpg" alt="feature"/>
+          <h1>A LinkedIn Profile That Works For You</h1>
+          <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+        </div>
+        <div class="feature-card">
+          <img src="CMS (3).jpg" alt="feature"/>
+          <h1>Interview Confidence</h1>
+          <p>Interview preparation with real HR professionals so you speak clearly, confidently, and convincingly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Javascript for Drop Down-->
+  <script>
+    let navbarBottomCard=document.getElementById("navbarBottomCard");
+    let iconEl=document.getElementById("icon");
+
+    icon.addEventListener("click",()=>{
+      navbarBottomCard.classList.toggle("toggle-bottom-bar");
+    });
+  </script>
+
+</body>
+</html>
